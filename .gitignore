@@ -1,0 +1,9 @@
+# Ignore local Terraform execution state
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ignore secret/variable files
+*.tfvars
+*.pem
+*.key
