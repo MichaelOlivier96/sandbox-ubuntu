@@ -55,14 +55,18 @@ Ensure the following tools are installed on your workstation:
    cd sandbox-ubuntu
 
 2. **Authenticate to Azure:**
+    ```bash
     az login
 
 3. **Initialize Terraform:**
+    ```bash
     terraform init
 
 4. **Review and apply the plan:**
+    ```bash
     terraform plan
     terraform apply
 
 5. **Clean up resources:**
+    ```bash
     terraform destroy
